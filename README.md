@@ -41,6 +41,7 @@ Un proyecto que construimos entre todos, con ayuda de la inteligencia artificial
 | `participantes/` | Una ficha por persona |
 | `equipos/` | Una carpeta por equipo, con su trabajo |
 | `ideas/` | Ideas, lluvias de ideas y propuestas para el futuro |
+| `presentaciones/` | Las presentaciones de las sesiones (se abren con Chrome) |
 
 ## Licencia
 

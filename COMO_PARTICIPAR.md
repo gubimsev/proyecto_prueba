@@ -120,7 +120,7 @@ Los **issues** son como incidencias BCF: cada uno es una tarea, una idea o un pr
 3. El formulario se abre en una ventana. Rellena **todos los campos marcados con \***. En una tarea son: el título (completa el que empieza por `[Tarea]`), el **Equipo** (su nombre, tal como aparece en su carpeta, por ejemplo `visor`), **Qué hay que hacer**, **Cómo sabremos que está terminada** y el **Nivel necesario**.
 4. Pulsa **Create**. La lista puede tardar unos segundos en mostrar el issue nuevo: no lo crees dos veces.
 
-También puedes pedírselo a la IA: «Crea en el repositorio gubimsev-IA/proyecto-comun una tarea para el equipo visor que consista en…».
+También puedes pedírselo a la IA: «Crea en el repositorio gubimsev/proyecto_prueba una tarea para el equipo visor que consista en…».
 
 **Para apoyar** una idea sin escribir nada, pulsa el emoji 👍 de su primer mensaje: así votamos.
 
